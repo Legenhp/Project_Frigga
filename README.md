@@ -53,7 +53,7 @@ git clone https://github.com/Legenhp/Project_Frigga.git
 cd Project_Frigga
 ```
 
-If you already cloned the repository, open PowerShell in that project folder instead.
+Alternatively, open the [GitHub repository](https://github.com/Legenhp/Project_Frigga), select **Code** > **Download ZIP**, and extract the archive. Open PowerShell in the extracted `Project_Frigga-main` folder. In either case, run the remaining commands from the project root.
 
 ### 3. Create the backend environment file
 
