@@ -133,6 +133,9 @@ A web app for creating notes and organizing files into folders, with account-bas
 - Upload, search, preview, download, and delete files.
 - Search suggestions show the folder path for matching files and folders.
 - Delete folders only when they’re empty.
+
+
+
 ##3 code 0
 1 it helped in create the dockerfile docker compose
  2 Troubleshot Docker startup and backend connection issues.
