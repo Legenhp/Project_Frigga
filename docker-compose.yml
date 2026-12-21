@@ -1,0 +1,43 @@
+
+services:
+  # MongoDB database
+  db:
+    image: mongo:8.0
+    container_name: frigga-mongodb
+    restart: unless-stopped
+    volumes:
+      - mongodb_data:/data/db
+    ports:
+      - "27017:27017"
+
+  # SeaweedFS file storage
+  seaweedfs:
+    image: chrislusf/seaweedfs:latest
+    container_name: frigga-storage
+    restart: unless-stopped
+    command: server -s3
+    ports:
+      - "8333:8333"
+      - "9333:9333"
+      - "8080:8080"
+    volumes:
+      - seaweedfs_data:/data
+
+  # Frigga backend
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: frigga-backend
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env
+    ports:
+      - "5000:5000"
+    depends_on:
+      - db
+      - seaweedfs
+
+volumes:
+  mongodb_data:
+  seaweedfs_data:
