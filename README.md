@@ -1,6 +1,6 @@
-# Frigga
+# Notes
 
-Frigga is a web app for saving notes and organizing files into folders. Create an account, search notes and files, and upload, preview, or download files.
+Notes is a web app for saving notes and organizing files into folders. Create an account, search notes and files, and upload, preview, or download files.
 
 ## Features
 
