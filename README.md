@@ -18,6 +18,12 @@ Notes is a web app for saving notes and organizing files into folders. Create an
 - **File storage:** SeaweedFS S3 API, accessed through the MinIO JavaScript client
 - **Local services:** Docker Compose
 
+## Problem solved by my project 
+Most of the notes and files application are online and require subscription like notion . In my project,users can just download and run this application offline, can make changes to match there needs without any subscription.
+it is easy to use .
+it is simple .
+
+
 ## How it fits together
 
 The browser runs the React/Vite app on port `5173`. It sends API requests to the Express backend on port `5000`. The backend stores account, note, folder, and file metadata in MongoDB, and stores uploaded file contents through SeaweedFS's S3-compatible API.
