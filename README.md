@@ -115,3 +115,25 @@ frontend\
   src\                 Vite app root (package.json, src\, public\)
 docker-compose.yml     MongoDB, SeaweedFS, and backend services
 ```
+
+## 1. Project name and description
+
+
+**Notes — Notes and File Organizer**
+
+A web app for creating notes and organizing files into folders, with account-based login.
+
+
+## 2. Features and functionality
+
+
+- Register and log in.
+- Create, search, and delete notes.
+- Create and browse nested folders.
+- Upload, search, preview, download, and delete files.
+- Search suggestions show the folder path for matching files and folders.
+- Delete folders only when they’re empty.
+##3 code 0
+1 it helped in create the dockerfile docker compose
+ 2 Troubleshot Docker startup and backend connection issues.
+3 helped in preparing  Docker and README instructions for running Frigga on another computer.
