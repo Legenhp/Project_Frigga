@@ -55,28 +55,13 @@ cd Project_Frigga
 
 Alternatively, open the [GitHub repository](https://github.com/Legenhp/Project_Frigga), select **Code** > **Download ZIP**, and extract the archive. Open PowerShell in the extracted `Project_Frigga-main` folder. In either case, run the remaining commands from the project root.
 
-### 3. Create the backend environment file
-
-From the project root, copy the safe example file:
-
-```powershell
-Copy-Item backend\.env.example backend\.env
-notepad backend\.env
-```
-
-Replace the example `JWT_SECRET` with a unique random value before using the app. You can generate one with:
-
-```powershell
-node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"
-```
-
-The `MINIO_ACCESS_KEY` and `MINIO_SECRET_KEY` example values are for this local-only Compose setup, where SeaweedFS starts without S3 authentication configured. Do not reuse them in a deployed or shared environment. Keep `backend\.env` private; it is ignored by Git.
 
 ### 4. Start the backend and its services
 
 From the project root, run:
 
 ```powershell
+cd .\Project_Frigga
 docker compose up -d --build
 docker compose ps
 ```
@@ -88,6 +73,7 @@ The first run downloads the MongoDB and SeaweedFS images and builds the backend 
 Open a second PowerShell window in the project root, then run:
 
 ```powershell
+cd .\Project_Frigga
 cd frontend\src
 npm ci
 npm run dev
