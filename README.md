@@ -61,7 +61,7 @@ Alternatively, open the [GitHub repository](https://github.com/Legenhp/Project_F
 From the project root, run:
 
 ```powershell
-cd .\Project_Frigga
+
 docker compose up -d --build
 docker compose ps
 ```
